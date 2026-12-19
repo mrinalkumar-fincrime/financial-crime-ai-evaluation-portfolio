@@ -1,0 +1,1 @@
+Plausible invalid approaches: use `>` instead of `>=`; aggregate across customers; ignore the time window; check count but not aggregate; flag domestic transfers; hard-code sample IDs; silently drop invalid records; omit rule rationale. Validators should detect these shortcuts. These are test examples, not allegations about customers.

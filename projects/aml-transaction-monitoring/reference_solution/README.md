@@ -1,0 +1,1 @@
+The reference implementation is `src/fincrime_eval/monitor.py`. It uses immutable dataclasses, Decimal comparisons, timezone-aware timestamps, customer grouping, deterministic sorting and explicit validation. This is one valid solution, not the only acceptable solution.
