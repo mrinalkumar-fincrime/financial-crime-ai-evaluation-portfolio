@@ -13,10 +13,10 @@ My professional background includes AML investigations, transaction monitoring, 
 ## Featured work
 **AML Transaction Monitoring Evaluation Lab** — a Python project using synthetic transactions, with reproducible scenarios, task prompt, tests, rubric and implementation notes.
 
-Repository: [Add published repository URL]
+Repository: (https://github.com/mrinalkumar-fincrime/financial-crime-ai-evaluation-portfolio/tree/main/projects/aml-transaction-monitoring)
 
 ## Connect
-- LinkedIn: [Add LinkedIn URL]
-- Email: [Add professional email]
+- LinkedIn: (https://www.linkedin.com/in/mrinal333/)
+- Email: (contact2mrinalkumar@gmail.com)
 
 All portfolio data is synthetic. These demonstrations are not production compliance tools.
