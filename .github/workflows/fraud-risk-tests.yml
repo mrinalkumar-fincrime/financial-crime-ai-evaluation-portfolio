@@ -4,11 +4,12 @@ name: Fraud Risk Scoring Tests
 on:
   push:
     paths:
-      - "financial-crime-ai-evaluation-portfolio/fraud-detection-risk-scoring/**"
+      - "projects/fraud-detection-risk-scoring/**"
       - ".github/workflows/fraud-risk-tests.yml"
+
   pull_request:
     paths:
-      - "financial-crime-ai-evaluation-portfolio/fraud-detection-risk-scoring/**"
+      - "projects/fraud-detection-risk-scoring/**"
       - ".github/workflows/fraud-risk-tests.yml"
 
 jobs:
@@ -17,7 +18,7 @@ jobs:
 
     defaults:
       run:
-        working-directory: financial-crime-ai-evaluation-portfolio/fraud-detection-risk-scoring
+        working-directory: projects/fraud-detection-risk-scoring
 
     steps:
       - name: Checkout repository
@@ -35,4 +36,3 @@ jobs:
 
       - name: Run automated tests
         run: pytest -v
-
