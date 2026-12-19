@@ -1,0 +1,1 @@
+The reference implementation is `src/fraud_risk/scorer.py`. It uses transparent additive rules and caps the score at 100. It is intentionally simple so evaluators can inspect each decision path. The score is not a probability and is not validated against real fraud outcomes.
