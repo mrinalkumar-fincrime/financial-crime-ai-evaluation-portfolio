@@ -1,0 +1,1 @@
+The reference implementation is in `src/sanctions_eval/screen.py`. It uses transparent heuristic scoring, validated thresholds, deterministic sorting and a human-review disclaimer. The score is not a probability and is not calibrated against real labelled data.
